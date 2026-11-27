@@ -19,11 +19,11 @@ https://learn.microsoft.com/
 - Heading structure inspected.
 
 ## Project Structure
-- `screenshots/` – Audit evidence screenshots.
-- `docs/` – Detailed accessibility audit report.
+- `screenshots - Audit evidence`
+- `audit-report.md - Detailed accessibility audit report`
 
 ## Detailed Report
-Refer to `docs/audit-report.md` for the audit findings.
+Refer to `audit-report.md` for the audit findings.
 
 ## Conclusion
 The audit recorded a Lighthouse accessibility score of 100/100. Manual checks were also performed to review keyboard navigation, focus visibility, search functionality, and heading structure.
