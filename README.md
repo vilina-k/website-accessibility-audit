@@ -20,7 +20,7 @@ https://learn.microsoft.com/
 
 ## Project Structure
 - `screenshots - Audit evidence`
-- `audit-report.md - Detailed accessibility audit report`
+- `docs/audit-report.md - Detailed accessibility audit report`
 
 ## Detailed Report
 Refer to `audit-report.md` for the audit findings.
