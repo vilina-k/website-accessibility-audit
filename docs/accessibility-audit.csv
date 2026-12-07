@@ -1,10 +1,1 @@
 issue_id,page_or_component,wcag_reference,evidence,severity,user_impact,recommended_fix,owner,status
-## Additional Accessibility Checks
-
-| Check | Result | Evidence |
-|---|---|---|
-| Image accessibility | Pass | Decorative image uses aria-hidden="true" |
-| Button accessibility | Pass | Accessible name: Search; Role: Button |
-| Link accessibility | Pass | Accessible name: Artificial Intelligence; Role: Link |
-| Heading structure | Pass | H1: 1, H2: 6, H3: 3 |
-| Form field accessibility | Pass | Search field has aria-label |
