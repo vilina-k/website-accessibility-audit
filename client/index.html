@@ -1,38 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Website accessibility audit project">
-    <title>Accessibility Audit</title>
-<link rel="stylesheet" href="style.css">
-
+    <meta name="description" content="Dynamic Posts Dashboard using REST API">
+    <title>Dynamic Posts Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<script src="script.js"></script>
 <body>
     <header>
-        <h1>Website Accessibility Audit</h1>
-        <p>Evaluating website accessibility and usability.</p>
+        <h1>Dynamic Posts Dashboard</h1>
+        <p>Explore and manage posts using live API data.</p>
     </header>
 
     <main>
-        <section aria-labelledby="about-heading">
-            <h2 id="about-heading">About This Project</h2>
-            <p>This project evaluates the accessibility of Microsoft Learn.</p>
+        <section aria-labelledby="controls-heading">
+            <h2 id="controls-heading">Explore Posts</h2>
+
+            <form id="search-form" role="search">
+                <label for="search-input">Search posts</label>
+                <input type="search" id="search-input"
+                       placeholder="Search by title or content">
+            </form>
+
+            <label for="sort-select">Sort posts</label>
+            <select id="sort-select">
+                <option value="asc">Title: A to Z</option>
+                <option value="desc">Title: Z to A</option>
+            </select>
+
+            <div id="category-tabs" aria-label="Post categories"></div>
         </section>
 
-        <section aria-labelledby="search-heading">
-            <h2 id="search-heading">Search</h2>
-            <form role="search">
-                <label for="search-input">Search topics</label>
-                <input type="search" id="search-input" name="q">
-                <button type="submit">Search</button>
-            </form>
+        <div id="loading-state" aria-live="polite" hidden>
+            <p>Loading posts...</p>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+        </div>
+
+        <div id="error-banner" role="alert" hidden></div>
+
+        <section aria-labelledby="posts-heading">
+            <h2 id="posts-heading">Posts</h2>
+            <p id="empty-state" hidden>No posts found.</p>
+            <div id="posts-container" aria-live="polite"></div>
         </section>
     </main>
 
     <footer>
-        <p>Website Accessibility Audit Project</p>
+        <p>Dynamic JavaScript DOM & REST API Client</p>
     </footer>
+
+    <script type="module" src="app.js"></script>
 </body>
 </html>
