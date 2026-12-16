@@ -1,1 +1,19 @@
 
+<dialog id="dashboard-modal" aria-labelledby="modal-heading">
+    <section>
+        <h2 id="modal-heading">Confirmation</h2>
+
+        <p>Are you sure you want to continue?</p>
+
+        <button type="button"
+            onclick="document.getElementById('dashboard-modal').close()">
+            Close
+        </button>
+    </section>
+</dialog>
+
+<button type="button"
+    onclick="document.getElementById('dashboard-modal').showModal()">
+    Open Modal
+</button>
+
