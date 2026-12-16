@@ -1,1 +1,117 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accessible Enterprise Dashboard">
+    <title>Enterprise Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Enterprise Dashboard</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="pages/reports.html">Reports</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="dashboard-layout">
+
+        <aside aria-label="Sidebar navigation">
+            <h2>Menu</h2>
+            <nav aria-label="Sidebar">
+                <ul>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#employees">Employees</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <section id="overview">
+                <h2>Dashboard Overview</h2>
+                <article>
+                    <h3>Welcome</h3>
+                    <p>Welcome to the accessible enterprise dashboard.</p>
+                </article>
+            </section>
+
+            <section id="employees">
+                <h2>Employee Information</h2>
+                <table>
+                    <caption>Employee Details</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Department</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>Alex</td>
+                            <td>Development</td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td>Sarah</td>
+                            <td>Design</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Form</h2>
+                <form>
+                    <fieldset>
+                        <legend>Employee Contact Details</legend>
+
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name"
+                               required autocomplete="name">
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                               required autocomplete="email">
+
+                        <button type="submit">Submit</button>
+                    </fieldset>
+                </form>
+            </section>
+
+            <section aria-labelledby="dialog-heading">
+                <h2 id="dialog-heading">Modal Dialog</h2>
+                <dialog id="info-dialog" aria-labelledby="modal-title">
+                    <h3 id="modal-title">Dashboard Information</h3>
+                    <p>This is an accessible modal dialog.</p>
+                    <button type="button" onclick="document.getElementById('info-dialog').close()">
+                        Close
+                    </button>
+                </dialog>
+                <button type="button"
+                        onclick="document.getElementById('info-dialog').showModal()">
+                    Open Dialog
+                </button>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Enterprise Dashboard. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
