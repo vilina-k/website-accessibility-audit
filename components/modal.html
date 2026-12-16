@@ -1,19 +1,45 @@
 
-<dialog id="dashboard-modal" aria-labelledby="modal-heading">
-    <section>
-        <h2 id="modal-heading">Confirmation</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Modal Component</title>
+</head>
+<body>
 
-        <p>Are you sure you want to continue?</p>
+<header>
+    <h1>Dashboard Modal</h1>
+</header>
+
+<main>
+    <section aria-labelledby="modal-section-title">
+        <h2 id="modal-section-title">Modal Dialog Example</h2>
 
         <button type="button"
-            onclick="document.getElementById('dashboard-modal').close()">
-            Close
+            onclick="document.getElementById('dashboard-modal').showModal()">
+            Open Modal
         </button>
+
+        <dialog id="dashboard-modal"
+            aria-labelledby="modal-heading">
+
+            <h2 id="modal-heading">Confirmation</h2>
+
+            <p>Are you sure you want to continue?</p>
+
+            <button type="button"
+                onclick="document.getElementById('dashboard-modal').close()">
+                Close
+            </button>
+
+        </dialog>
     </section>
-</dialog>
+</main>
 
-<button type="button"
-    onclick="document.getElementById('dashboard-modal').showModal()">
-    Open Modal
-</button>
+<footer>
+    <p>Enterprise Dashboard - 2026</p>
+</footer>
 
+</body>
+</html>
