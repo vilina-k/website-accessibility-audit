@@ -1,44 +1,53 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Form</title>
+</head>
+<body>
 
-<section aria-labelledby="employee-form-title">
-    <h2 id="employee-form-title">Employee Registration</h2>
+<header>
+    <h1>Employee Registration</h1>
+</header>
 
-    <form action="#" method="get">
+<main>
+    <section aria-labelledby="employee-form-title">
+        <h2 id="employee-form-title">Employee Contact Details</h2>
 
-        <fieldset>
-            <legend>Personal Information</legend>
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Personal Information</legend>
 
-            <label for="employee-name">Full Name</label>
-            <input
-                type="text"
-                id="employee-name"
-                name="employee-name"
-                required
-                minlength="3"
-                autocomplete="name"
-                aria-label="Employee full name">
+                <label for="employee-name">Full Name</label>
+                <input type="text" id="employee-name"
+                    name="employee-name" required minlength="3"
+                    autocomplete="name">
 
-            <label for="employee-email">Email Address</label>
-            <input
-                type="email"
-                id="employee-email"
-                name="employee-email"
-                required
-                autocomplete="email">
+                <label for="employee-email">Email Address</label>
+                <input type="email" id="employee-email"
+                    name="employee-email" required
+                    autocomplete="email">
 
-            <label for="employee-phone">Phone Number</label>
-            <input
-                type="tel"
-                id="employee-phone"
-                name="employee-phone"
-                pattern="[0-9]{10}"
-                required
-                aria-describedby="phone-help">
+                <label for="employee-phone">Phone Number</label>
+                <input type="tel" id="employee-phone"
+                    name="employee-phone" pattern="[0-9]{10}"
+                    required aria-describedby="phone-help">
 
-            <small id="phone-help">Enter a 10-digit phone number.</small>
+                <small id="phone-help">
+                    Enter a 10-digit phone number.
+                </small>
 
-            <button type="submit">Register Employee</button>
-        </fieldset>
+                <button type="submit">Register Employee</button>
+            </fieldset>
+        </form>
+    </section>
+</main>
 
-    </form>
-</section>
+<footer>
+    <p>Enterprise Dashboard</p>
+</footer>
+
+</body>
+</html>
