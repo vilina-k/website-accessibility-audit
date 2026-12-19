@@ -5,42 +5,72 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="TaskFlow Smart Task Management System">
-    <title>TaskFlow | Smart Task Manager</title>
+    <title>TaskFlow - Smart Task Manager</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>TaskFlow</h1>
-        <p>Organize your work. Achieve your goals.</p>
-    </header>
+<header>
+    <h1>TaskFlow</h1>
+    <p>Organize your work. Achieve your goals.</p>
+</header>
 
-    <main>
-        <section id="auth-section">
-            <h2>Welcome to TaskFlow</h2>
-            <p>Manage your daily tasks efficiently.</p>
+<main>
+    <section id="auth-section">
+        <h2 id="auth-title">Welcome to TaskFlow</h2>
+        <p id="auth-description">Login or create an account to manage your tasks.</p>
 
-            <form id="login-form">
-                <label for="email">Email</label>
-                <input type="email" id="email" required>
+        <form id="auth-form">
+            <label for="email">Email</label>
+            <input type="email" id="email" required autocomplete="email">
 
-                <label for="password">Password</label>
-                <input type="password" id="password" required>
+            <label for="password">Password</label>
+            <input type="password" id="password" required minlength="6" autocomplete="current-password">
 
-                <button type="submit">Login</button>
-            </form>
+            <button type="submit" id="auth-submit">Login</button>
+        </form>
 
-            <p id="auth-message" role="status"></p>
-        </section>
+        <p id="auth-message" role="status"></p>
 
-        <section id="dashboard" hidden>
-            <h2>My Dashboard</h2>
+        <button type="button" id="toggle-auth" class="secondary">
+            Create an account
+        </button>
+    </section>
 
-            <button id="logout-btn" type="button">Logout</button>
+    <section id="dashboard" hidden>
+        <div class="dashboard-header">
+            <div>
+                <h2>My Dashboard</h2>
+                <p id="welcome-message"></p>
+            </div>
+            <button type="button" id="logout-btn" class="danger">Logout</button>
+        </div>
+
+        <div class="stats">
+            <article>
+                <h3 id="total-count">0</h3>
+                <p>Total Tasks</p>
+            </article>
+            <article>
+                <h3 id="pending-count">0</h3>
+                <p>Pending</p>
+            </article>
+            <article>
+                <h3 id="progress-count">0</h3>
+                <p>In Progress</p>
+            </article>
+            <article>
+                <h3 id="completed-count">0</h3>
+                <p>Completed</p>
+            </article>
+        </div>
+
+        <section class="task-form-section">
+            <h2 id="form-heading">Add New Task</h2>
 
             <form id="task-form">
                 <label for="task-title">Task Title</label>
-                <input type="text" id="task-title" required>
+                <input type="text" id="task-title" placeholder="Enter task title" required maxlength="100">
 
                 <label for="task-category">Category</label>
                 <select id="task-category">
@@ -56,18 +86,37 @@
                     <option value="Completed">Completed</option>
                 </select>
 
-                <button type="submit">Add Task</button>
+                <button type="submit" id="save-task-btn">Add Task</button>
+                <button type="button" id="cancel-edit-btn" class="secondary" hidden>
+                    Cancel
+                </button>
             </form>
+        </section>
+
+        <section>
+            <h2>Manage Tasks</h2>
 
             <label for="search-task">Search Tasks</label>
-            <input type="search" id="search-task"
-                   placeholder="Search your tasks">
+            <input type="search" id="search-task" placeholder="Search tasks...">
+
+            <label for="filter-status">Filter by Status</label>
+            <select id="filter-status">
+                <option value="All">All Tasks</option>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
 
             <div id="task-list" aria-live="polite"></div>
+            <p id="empty-state" hidden>No tasks found.</p>
         </section>
-    </main>
+    </section>
+</main>
 
-    <script src="app.js"></script>
+<footer>
+    <p>TaskFlow - Smart Task Management System</p>
+</footer>
+
+<script src="app.js"></script>
 </body>
 </html>
-
