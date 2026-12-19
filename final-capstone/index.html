@@ -1,1 +1,73 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow Smart Task Management System">
+    <title>TaskFlow | Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Organize your work. Achieve your goals.</p>
+    </header>
+
+    <main>
+        <section id="auth-section">
+            <h2>Welcome to TaskFlow</h2>
+            <p>Manage your daily tasks efficiently.</p>
+
+            <form id="login-form">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="auth-message" role="status"></p>
+        </section>
+
+        <section id="dashboard" hidden>
+            <h2>My Dashboard</h2>
+
+            <button id="logout-btn" type="button">Logout</button>
+
+            <form id="task-form">
+                <label for="task-title">Task Title</label>
+                <input type="text" id="task-title" required>
+
+                <label for="task-category">Category</label>
+                <select id="task-category">
+                    <option value="Personal">Personal</option>
+                    <option value="Work">Work</option>
+                    <option value="Study">Study</option>
+                </select>
+
+                <label for="task-status">Status</label>
+                <select id="task-status">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+            </form>
+
+            <label for="search-task">Search Tasks</label>
+            <input type="search" id="search-task"
+                   placeholder="Search your tasks">
+
+            <div id="task-list" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
